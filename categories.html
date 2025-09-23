@@ -16,7 +16,7 @@
                             Six Band Shooters
                         </a>
                         <div class="products-flex">
-                            <a href="products.html">Products</a>
+                            <a href="index.html">Products</a>
                             <a href="categories.html">Categories</a>
                         </div>
                         <div class="hamburger">
@@ -27,15 +27,12 @@
                     </div>
                 </div>
             </header>
-        
-        </header>
         <div class="container">
             <div class="cta-container">
                 <a href="https://wa.me/923256364251" class="cta-button" target="_blank">
                     <i class="fab fa-whatsapp"></i> Contact Us on WhatsApp
                 </a>
             </div>
-            
             <div class="img-gallery">
                 <div class="img-item">
                     <img class="img-size" src="./img/WhatsApp Image 2025-08-22 at 6.02.44 PM.jpeg" alt="_blank">
@@ -48,9 +45,8 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
                 <div class="img-item">
-                    <img class="img-size" src="./img/WhatsApp Image 2025-08-22 at 6.02.44 PM.jpeg" alt="Drum Set">
+                    <img class="img-size" src="./img/WhatsApp Image 2025-08-22 at 6.02.44 PM.jpeg" alt="_blank">
                     <div class="product-info">
                         <div class="product-name">shooter band</div>
                         <div class="product-price">499.99</div>
@@ -60,11 +56,10 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
                 <div class="img-item">
-                    <img class="img-size" src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Microphone">
+                    <img class="img-size" src="./img/WhatsApp Image 2025-09-09 at 8.27.38 PM.jpeg" alt="_blank">
                     <div class="product-info">
-                        <div class="product-name">shooterband</div>
+                        <div class="product-name">shooter band</div>
                         <div class="product-price">1249.99</div>
                     </div>
                     <a href="https://wa.me/923256364251?text=Hi,%20I'm%20interested%20in%20band%20shooter" class="whatsapp-btn" target="_blank">
@@ -72,9 +67,8 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
                 <div class="img-item">
-                    <img class="img-size" src="https://images.unsplash.com/photo-1571974599782-87624638275f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Keyboard">
+                    <img class="img-size" src="https://images.unsplash.com/photo-1571974599782-87624638275f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="_blank">
                     <div class="product-info">
                         <div class="product-name">band shooter</div>
                         <div class="product-price">499.5</div>
@@ -84,9 +78,8 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
                 <div class="img-item">
-                    <img class="img-size" src="https://images.unsplash.com/photo-1598488031591-2b4c0e181a4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Headphones">
+                    <img class="img-size" src="https://images.unsplash.com/photo-1598488031591-2b4c0e181a4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="_blank">
                     <div class="product-info">
                         <div class="product-name">band shooter</div>
                         <div class="product-price">599.99</div>
@@ -96,9 +89,8 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
-                <div class="img-item">
-                    <img class="img-size" src="https://images.unsplash.com/photo-1581105720573-4cf30080f175?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Studio Equipment">
+                 <div class="img-item">
+                    <img class="img-size" src="./img/WhatsApp Image 2025-09-09 at 8.27.40 PM.jpeg" alt="_blank">
                     <div class="product-info">
                         <div class="product-name">band shooter</div>
                         <div class="product-price">1299.99</div>
@@ -108,7 +100,6 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
                 <div class="img-item">
                     <img class="img-size" src="./img/images.jpeg" alt="_blank">
                     <div class="product-info">
@@ -120,8 +111,7 @@
                         <span class="tooltip">Contact via WhatsApp</span>
                     </a>
                 </div>
-                
-                <div class="img-item">
+                 <div class="img-item">
                     <img class="img-size" src="./img/WhatsApp Image 2025-08-22 at 6.02.44 PM.jpeg" alt="_blank">
                     <div class="product-info">
                         <div class="product-name">shooter band</div>
@@ -177,6 +167,76 @@
                         </a>
                     </div>
             </div>  
-          <script src="products.html"></script>
+            <script>
+                const hamburger = document.querySelector('.hamburger');
+                const navMenu = document.querySelector('.products-flex');
+                 hamburger.addEventListener('click', () => {
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+                   document.addEventListener('click', (e) => {
+                    if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                    }
+                });
+                const slider = document.querySelector('.slider');
+                const slides = document.querySelectorAll('.slide');
+                const dots = document.querySelectorAll('.slider-dot');
+                const prevBtn = document.querySelector('.arrow.prev');
+                const nextBtn = document.querySelector('.arrow.next');
+                let currentSlide = 0;
+                const slideCount = slides.length;
+                function updateSlider() {
+                    slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+                    dots.forEach((dot, index) => {
+                        if (index === currentSlide) {
+                            dot.classList.add('active');
+                        } else {
+                            dot.classList.remove('active');
+                        }
+                    });
+                }
+                function nextSlide() {
+                    currentSlide = (currentSlide + 1) % slideCount;
+                    updateSlider();
+                }
+                function prevSlide() {
+                    currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+                    updateSlider();
+                }
+                let slideInterval = setInterval(nextSlide, 5000);
+                nextBtn.addEventListener('click', () => {
+                    clearInterval(slideInterval);
+                    nextSlide();
+                    slideInterval = setInterval(nextSlide, 5000);
+                });
+                
+                prevBtn.addEventListener('click', () => {
+                    clearInterval(slideInterval);
+                    prevSlide();
+                    slideInterval = setInterval(nextSlide, 5000);
+                });
+                
+                // Event listeners for dots
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        clearInterval(slideInterval);
+                        currentSlide = index;
+                        updateSlider();
+                        slideInterval = setInterval(nextSlide, 5000);
+                    });
+                });
+                
+                // Pause auto-slide when hovering over slider
+                const sliderContainer = document.querySelector('.slider-container');
+                sliderContainer.addEventListener('mouseenter', () => {
+                    clearInterval(slideInterval);
+                });
+                
+                sliderContainer.addEventListener('mouseleave', () => {
+                    slideInterval = setInterval(nextSlide, 5000);
+                });
+            </script>
 </body>
 </html>
